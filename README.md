@@ -1,165 +1,181 @@
-<h1 align="center">Hi 👋, I'm [Hariram]</h1>
-<h3 align="center">Aspiring Full Stack Developer | MERN Stack Developer | Passionate Programmer</h3><p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+JavaScript;Building+Modern+Web+Applications;Passionate+About+Learning+New+Technologies" />
-</p>---
+# 👋 Hey, I'm HariRam!
 
-🚀 About Me
+\<h3 align="center">   🚀 Full Stack Developer | MERN Stack Developer \</h3>
 
-- 👨‍💻 I'm an aspiring Full Stack Web Developer passionate about programming and web technologies.
-- 💡 I enjoy developing responsive and user-friendly web applications.
-- 🌱 Currently improving my skills in MERN Stack Development.
-- 💻 Interested in building real-world projects using React.js and Node.js.
-- 🔍 Exploring modern web technologies and backend development.
-- 🤝 Open to Full Stack Developer and MERN Stack Developer opportunities.
-- ⚡ Fun Fact: I love learning new technologies and turning ideas into working applications.
+\<h3 align="center">   Turning Ideas Into Digital Experiences 💻 \</h3>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Code.+Create.+Innovate.+Repeat](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=23\&duration=2500\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=850\&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Code.+Create.+Innovate.+Repeat)." /> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Hariram1508&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=Hariram1508\&label=PROFILE+VIEWS\&color=8B5CF6\&style=for-the-badge)" /> \</p>
 
 ---
 
-🔗 Connect With Me
+## 💫 About Me
 
-<p align="left">
-<a href="https://github.com/Hariram1508">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="[https://www.linkedin.com/in/hariram-hariram-024308296?utm_source=share_via&utm_content=profile&utm_medium=member_android]">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:[hariaramhariaram@gamil.com]">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>---
+I'm **HariRam**, an aspiring Full Stack Developer passionate about programming, web technologies, and building meaningful digital experiences.
 
-💻 Technical Skills
+- 💻 Passionate about Full Stack Web Development.
+- ⚛️ Interested in React.js and modern frontend development.
+- 🛠️ Building backend applications using Node.js and Express.js.
+- 🗄️ Working with MongoDB and MySQL databases.
+- 🚀 Enjoy transforming creative ideas into real-world applications.
+- 🌱 Always learning new technologies and improving my development skills.
+- 🤝 Open to collaboration, internships, and Full Stack Developer opportunities.
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,java,bootstrap,tailwind,git,github,vscode,postman"/>
-</p>Programming Languages
-
-- C
-- JavaScript
-- Python
-- Java (Basics)
-
-Frontend Development
-
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Bootstrap
-- Tailwind CSS
-
-Backend Development
-
-- Node.js
-- Express.js
-- REST API
-
-Database
-
-- MongoDB
-- MySQL
-
-Tools
-
-- Git & GitHub
-- VS Code
-- Postman
-- npm
+**My Goal:** To become a skilled software developer by continuously learning, building, and innovating.
 
 ---
 
-🚀 Featured Projects
+## 🛠️ Technology Stack
 
-1. Smart Agriculture Management System
+### 👨‍💻 Programming Languages
 
-A full-stack web application designed to help farmers manage agricultural activities and access useful farming information.
+\<p> \<img src="[https://skillicons.dev/icons?i=c,js,python,java](https://skillicons.dev/icons?i=c,js,python,java)"/> \</p>
 
-Tech Stack: "React.js" "Node.js" "Express.js" "MongoDB"
+### 🎨 Frontend Development
 
-- Responsive user interface
-- Frontend and backend integration
-- Database management
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)"/> \</p>
 
-Repository: "Smart Agriculture Management System" (https://github.com/Hariram1508/Smart-Agri-web)
+### ⚙️ Backend Development
 
-2. Student Marks Management System
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)"/> \</p>
 
-A web application designed to manage student details, subject information, marks, and academic records.
+### 🗄️ Database & Developer Tools
 
-Tech Stack: "HTML" "CSS" "JavaScript" "React.js" "MySQL"
-
-3. College Placement Management System
-
-A full-stack application designed to manage student profiles, company details, placement activities, and interview schedules.
-
-Tech Stack: "React.js" "Node.js" "Express.js" "MongoDB"
-
-4. Job Portal Application
-
-A web application that helps job seekers explore job opportunities and manage job applications.
-
-Tech Stack: "React.js" "Node.js" "Express.js" "MongoDB"
+\<p> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman,npm](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman,npm)"/> \</p>
 
 ---
 
-📊 GitHub Stats
+## 🚀 Featured Projects
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hariram1508&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariram1508&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>---
+### 🌱 01. Smart Agriculture Management System
 
-🔥 GitHub Streak
+A full-stack web application designed to support agricultural activities through a modern and user-friendly platform.
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hariram1508&theme=tokyonight&hide_border=true"/>
-</p>---
+**Tech Stack:** React.js | Node.js | Express.js | MongoDB
 
-📈 Contribution Graph
+- Responsive user interface.
+- Frontend and backend integration.
+- Database management.
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hariram1508&theme=tokyo-night"/>
-</p>---
+🔗 [GitHub Repository](https://github.com/Hariram1508/Smart-Agri-web)
 
-🎯 Currently Learning
+### 🎓 02. Student Marks Management System
 
-- Advanced JavaScript
-- React.js
-- Node.js & Express.js
-- MongoDB & MySQL
-- Next.js
-- TypeScript
-- REST API Development
-- Full Stack Application Development
+A web application designed to manage student information, subject details, academic marks, and student performance records.
 
----
+**Tech Stack:** HTML | CSS | JavaScript | React.js | MySQL
 
-🛠️ Current Focus
+### 💼 03. College Placement Management System
 
-- Building real-world Full Stack applications.
-- Improving frontend and backend development skills.
-- Creating responsive and modern user interfaces.
-- Learning best practices in software development.
-- Contributing to GitHub projects.
+A full-stack application designed to manage student profiles, company details, interview schedules, and placement activities.
+
+**Tech Stack:** React.js | Node.js | Express.js | MongoDB
+
+### 🛒 04. E-Commerce Web Application
+
+An online shopping platform concept featuring product listings, user authentication, shopping cart, and order management.
+
+**Tech Stack:** React.js | Node.js | Express.js | MongoDB
 
 ---
 
-💼 Career Objective
+## 📊 GitHub Statistics
 
-To start my career as a Junior Full Stack Developer / MERN Stack Developer, where I can apply my programming knowledge, develop real-world applications, learn new technologies, and contribute to innovative projects.
-
----
-
-💬 Favorite Quote
-
-«"Great things are done by a series of small things brought together." – Vincent van Gogh»
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Hariram1508&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Hariram1508\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hariram1508&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Hariram1508\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Hariram1508&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p><h3 align="center">✨ Thanks for visiting my GitHub Profile! ✨</h3><p align="center">Let's Connect, Collaborate and Build Something Awesome! 🚀</p>
+## 🔥 Contribution Streak
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Hariram1508&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Hariram1508\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Hariram1508&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Hariram1508\&theme=tokyo-night\&hide_border=true)" />
+\</p>
+
+---
+
+## 🎯 Currently Learning
+
+- ⚛️ Advanced React.js
+- ▲ Next.js
+- 🟦 TypeScript
+- 🟢 Node.js & Express.js
+- 🍃 MongoDB & MySQL
+- 🔗 REST API Development
+- ☁️ Cloud Technologies
+  
+
+---
+
+## 🧠 Developer Mindset
+
+```javascript
+const hariRam = {
+    name: "HariRam",
+    role: "Full Stack Developer",
+    currentlyLearning: "MERN Stack Development",
+
+    skills: {
+        languages: ["C", "JavaScript", "Python", "Java"],
+        frontend: ["HTML", "CSS", "React.js"],
+        backend: ["Node.js", "Express.js"],
+        database: ["MongoDB", "MySQL"],
+        tools: ["Git", "GitHub", "VS Code", "Postman"]
+    },
+
+    interests: [
+        "Web Development",
+        "Software Engineering",
+        "Building Real-World Projects",
+        "Learning New Technologies"
+    ],
+
+    mindset: "Never Stop Learning 🚀"
+};
+
+console.log("Let's Build Something Amazing!");
+```
+
+---
+
+## 💼 Career Objective
+
+Aspiring to begin my professional journey as a **Junior Full Stack Developer / MERN Stack Developer**, where I can apply my technical knowledge, contribute to real-world projects, collaborate with talented teams, and continuously grow as a software developer.
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/Hariram1508](https://github.com/Hariram1508)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+## 🌟 My Developer Quote
+
+\<p align="center">
+&#x20; \<i>"The best way to predict the future is to create it."\</i>
+\</p>
+
+\<h3 align="center">
+&#x20; 💜 Thanks for Visiting My GitHub Profile!
+\</h3>
+
+\<h4 align="center">
+&#x20; 🚀 CODE | CREATE | LEARN | INNOVATE
+\</h4>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=8B5CF6\&height=120\&section=footer)" />
+\</p>
 
 
 
