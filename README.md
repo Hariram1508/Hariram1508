@@ -1,4 +1,4 @@
-
+<h1 align="center">Hi 👋, I'm [Hariram]</h1>
 <h3 align="center">Aspiring Full Stack Developer | MERN Stack Developer | Passionate Programmer</h3><p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+JavaScript;Building+Modern+Web+Applications;Passionate+About+Learning+New+Technologies" />
 </p>---
@@ -162,15 +162,7 @@ To start my career as a Junior Full Stack Developer / MERN Stack Developer, wher
 </p><h3 align="center">✨ Thanks for visiting my GitHub Profile! ✨</h3><p align="center">Let's Connect, Collaborate and Build Something Awesome! 🚀</p>
 
 
-### GitHub Stats
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hariram1508&layout=compact)
-
-<p>
-  <a href="http://www.github.com/Hariram1508">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hariram1508&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
-  </a>
-</p>
 
 
 ## Here are some 🦜 Party Parrots:
