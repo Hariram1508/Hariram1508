@@ -200,8 +200,8 @@ I'm looking for an opportunity as a **Junior Full Stack Developer / MERN Stack D
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="[https://www.linkedin.com/in/hariram-hariram-024308296]">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/your-actual-profile/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:[hariaramhariaram@gmail.com]">
