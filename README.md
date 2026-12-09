@@ -83,9 +83,11 @@ A productivity application to organize daily tasks with authentication.
 
 # 🔥 GitHub Streak
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[https://github.com/Hariram1508]&theme=tokyonight&hide_border=true"/>
-</p>
+<div align="center">
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hariram1508&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
+
+</div>
 
 # 📈 Contribution Graph
 
