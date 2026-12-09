@@ -1,228 +1,139 @@
+<h1 align="center">Hi 👋, I'm [Hariram]</h1>
 
-<!-- ===================================================== -->
-<!--              HARIRAM - GITHUB PROFILE                 -->
-<!-- ===================================================== -->
+<h3 align="center">
+🌐 Full Stack Web Developer | Passionate Problem Solver | Building Modern Web Experiences
+</h3>
 
-<div align="center">
-
-# 👋 Hey, I'm HariRam!
-
-### 🚀 Full Stack Developer | MERN Stack Developer
-
-**Building Modern Web Applications & Turning Ideas Into Reality.**
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;JavaScript+%7C+React.js+%7C+Node.js;MERN+Stack+Developer;Building+Creative+Web+Experiences;Always+Learning+Something+New!" />
-
-<img src="https://komarev.com/ghpvc/?username=Hariram1508&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-## 💫 About Me
-
-Hi! I'm **HariRam**, an aspiring Full Stack Developer passionate about programming, web technologies, and building real-world applications.
-
-- 💻 Interested in Full Stack Web Development.
-- ⚛️ Working with React.js and modern frontend technologies.
-- 🌐 Exploring Node.js, Express.js and REST APIs.
-- 🗄️ Working with MongoDB and MySQL databases.
-- 🚀 Love creating responsive and user-friendly applications.
-- 🧠 Always improving my coding and problem-solving skills.
-- 🤝 Open to collaboration and developer opportunities.
-
-**My Goal:** To become a skilled Full Stack Software Developer and build impactful digital products.
-
----
-
-## 🛠️ Technologies & Tools
-
-### 👨‍💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,js,java" />
-</p>
-
-### 🎨 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### 🗄️ Database & Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman,npm" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Web+Developer;JavaScript+%7C+React+%7C+Node.js;Always+Learning+New+Technologies;Let's+Build+Something+Awesome!" />
 </p>
 
 ---
 
-## 🚀 My Featured Projects
+## 🚀 About Me
 
-### 🌱 Smart Agriculture Management System
-
-A full-stack web application focused on agricultural management with a user-friendly interface.
-
-**Technologies:** React.js | Node.js | Express.js | MongoDB
-
-🔗 [View GitHub Repository]()
-
-### 🎓 Student Marks Management System
-
-An application for managing student details, subjects, marks and academic records.
-
-**Technologies:** HTML | CSS | JavaScript | React.js | MySQL
-
-### 💼 College Placement Management System
-
-A platform for organizing student profiles, company details, interview schedules and placement activities.
-
-**Technologies:** React.js | Node.js | Express.js | MongoDB
-
-### 🛒 E-Commerce Web Application
-
-An online shopping application concept with product listings, shopping cart and user authentication.
-
-**Technologies:** React.js | Node.js | Express.js | MongoDB
+- 💻 I'm a **Full Stack Web Developer** passionate about creating responsive and user-friendly web applications.
+- 🚀 I enjoy turning ideas into real-world projects.
+- 🌱 Currently learning **Next.js, TypeScript, and Cloud Technologies**.
+- 🤝 Open to collaborating on exciting web development and open source projects.
+- 📚 Always exploring modern technologies and best development practices.
+- ⚡ Fun Fact: **I love solving coding challenges and building useful applications.**
 
 ---
 
-## 📊 GitHub Statistics
+## 🌐 Connect With Me
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hariram1508&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariram1508&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
-
-</div>
-
----
-
-## 🔥 GitHub Contribution Streak
-
-<div align="center">
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hariram1508&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
-
-</div>
+<p align="left">
+  <a href="[https://www.linkedin.com/in/hariram-hariram-024308296/]">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="[https://hariram-portfolio.vercel.app/]">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="mailto:[hariramhariramn2004@gmail.com]">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 📈 Contribution Activity
+# 💻 Tech Stack
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hariram1508&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,firebase,tailwind,bootstrap,git,github,vscode,figma,postman,npm,vite"/>
+</p>
 
 ---
 
-## 🎯 Currently Learning
+# 🚀 Featured Projects
 
-- ⚛️ Advanced React.js
-- 🟢 Node.js & Express.js
-- 🍃 MongoDB & MySQL
-- ▲ Next.js & TypeScript
-- 🔗 REST API Development
-- ☁️ Cloud Technologies
+## 🌍 Portfolio Website
+Modern personal portfolio showcasing projects, skills, and experience.
+
+**Tech Stack:** `HTML` `CSS` `JavaScript` `React`
+
 
 
 ---
 
-## 💡 My Developer Mindset
+## 🛒 E-Commerce Website
+A responsive online shopping platform with authentication and cart functionality.
 
-```javascript
-const hariRam = {
-    name: "HariRam",
-    role: "Full Stack Developer",
+**Tech Stack:** `React` `Node.js` `Express` `MongoDB`
 
-    languages: [
-        "C",
-        "JavaScript",
-    ],
 
-    frontend: [
-        "HTML",
-        "CSS",
-        "React.js"
-    ],
-
-    backend: [
-        "Node.js",
-        "Express.js"
-    ],
-
-    databases: [
-        "MongoDB",
-        "MySQL"
-    ],
-
-    tools: [
-        "Git",
-        "GitHub",
-        "VS Code",
-        "Postman"
-    ],
-
-    interests: [
-        "Web Development",
-        "Full Stack Projects",
-        "Modern Technologies"
-    ],
-
-    mindset: "Learn | Build | Improve 🚀"
-};
-
-console.log("Let's Build Something Amazing!");
-```
 
 ---
 
-## 💼 Career Objective
+## ✅ Task Management App
+A productivity application to organize daily tasks with authentication.
 
-I'm looking for an opportunity as a **Junior Full Stack Developer / MERN Stack Developer**, where I can apply my programming knowledge, work on real-world projects, collaborate with experienced developers and continuously grow my technical skills.
+**Tech Stack:** `React` `Firebase` `Tailwind CSS`
 
----
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Hariram1508">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/your-actual-profile/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:[hariaramhariaram@gmail.com]">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
 
 ---
 
-<div align="center">
+# 📊 GitHub Stats
 
-### 💜 Thanks for Visiting My Profile!
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=[https://github.com/Hariram1508]&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[https://github.com/Hariram1508]&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-**Code. Create. Learn. Repeat.**
+# 🔥 GitHub Streak
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:8B5CF6&height=120&section=footer" />
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[https://github.com/Hariram1508]&theme=tokyonight&hide_border=true"/>
+</p>
 
-</div>
+# 📈 Contribution Graph
 
-<!-- END OF README -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[https://github.com/Hariram1508]&theme=tokyo-night"/>
+</p>
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=[https://github.com/Hariram1508]&theme=tokyonight&no-frame=true&margin-w=10"/>
+</p>
+
+---
+
+# 🛠 Currently Working On
+- 🚀 Building full-stack web applications.
+- 🌱 Learning advanced React ecosystem.
+- ☁️ Exploring cloud deployment and DevOps.
+- 📱 Improving responsive UI/UX design.
+
+# 📚 Currently Learning
+- TypeScript
+- Next.js
+- Docker
+- AWS
+- System Design
+- Backend Architecture
+
+# 🎯 Goals for 2025
+- ✅ Contribute to Open Source
+- ✅ Build SaaS Applications
+- ✅ Master Full Stack Development
+- ✅ Learn Cloud Computing
+- ✅ Grow My Developer Portfolio
+
+# 💡 Favorite Quote
+> "Code is like humor. When you have to explain it, it's bad." – Cory House
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=[https://github.com/Hariram1508]&label=Profile+Views&color=0e75b6&style=flat"/>
+</p>
+
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
+
+<p align="center">
+  If you like my work, consider giving a ⭐ to my repositories and connecting with me.
+</p>
 
 
 
