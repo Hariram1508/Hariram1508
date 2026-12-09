@@ -71,7 +71,7 @@ A full-stack web application focused on agricultural management with a user-frie
 
 **Technologies:** React.js | Node.js | Express.js | MongoDB
 
-🔗 [View GitHub Repository](https://github.com/Hariram1508/Smart-Agri-web)
+🔗 [View GitHub Repository]()
 
 ### 🎓 Student Marks Management System
 
@@ -133,7 +133,7 @@ An online shopping application concept with product listings, shopping cart and 
 - ▲ Next.js & TypeScript
 - 🔗 REST API Development
 - ☁️ Cloud Technologies
-- 🐳 Docker & Deployment
+
 
 ---
 
