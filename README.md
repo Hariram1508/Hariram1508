@@ -92,7 +92,7 @@ A productivity application to organize daily tasks with authentication.
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[https://github.com/Hariram1508]&theme=tokyo-night"/>
+  <img src="https://github.com/Hariram1508 username=[https://github.com/Hariram1508]&theme=tokyo-night"/>
 </p>
 
 # 🏆 GitHub Trophies
