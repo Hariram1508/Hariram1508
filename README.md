@@ -27,7 +27,7 @@
   <a href="[https://www.linkedin.com/in/hariram-hariram-024308296/]">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="[https://hariram-portfolio.vercel.app/]">
+  <a href="[https://hariram-n-portfolio.vercel.app/]">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:[hariramhariramn2004@gmail.com]">
