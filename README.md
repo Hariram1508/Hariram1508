@@ -90,7 +90,9 @@ A productivity application to organize daily tasks with authentication.
 </div>
 
 # 📈 Contribution Graph
-
+           <div align="center">
+<img src=https://github.com/Hariram1508/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</div>
 <p align="center">
   <img src="https://github.com/Hariram1508 username=[https://github.com/Hariram1508]&theme=tokyo-night"/>
 </p>
